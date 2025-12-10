@@ -1,0 +1,26 @@
+/* Custom CSS untuk Portofolio Anda */
+
+/* Contoh: Memberi padding lebih pada bagian section */
+section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+
+/* Contoh: Efek hover pada kartu proyek */
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Contoh: Penyesuaian gambar profil */
+#home img {
+    border: 5px solid #fff; /* Border putih */
+}
+
+/* Membuat Navigasi terlihat lebih jelas saat menggulir */
+.navbar-dark.bg-dark {
+    background-color: rgba(33, 37, 41, 0.95) !important; /* Semi-transparan untuk efek 'frosted' */
+}
